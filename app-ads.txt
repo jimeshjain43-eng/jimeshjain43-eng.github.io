@@ -3716,3 +3716,22 @@ smartadserver.com, 3050, RESELLER
 rubiconproject.com, 17280, RESELLER, 0bfd66d529a55807
 pubmatic.com, 157743, RESELLER, 5d62403b186f2ace
 sharethrough.com, 4937, RESELLER, d53b998a7bd4ecd2
+
+===============
+OWNERDOMAIN= jimeshjain43-eng.github.io
+MANAGERDOMAIN= anymanager.io
+anymanager.io, A5220, DIRECT
+google.com, pub-9058291854443881, RESELLER, f08c47fec0942fa0
+google.com, pub-3389025920703065, RESELLER, f08c47fec0942fa0
+
+OWNERDOMAIN= jimeshjain43-eng.github.io
+MANAGERDOMAIN= anymanager.io
+anymanager.io, G23101479027, DIRECT
+google.com, pub-9058291854443881, RESELLER, f08c47fec0942fa0
+google.com, pub-3389025920703065, RESELLER, f08c47fec0942fa0
+
+OWNERDOMAIN= jimeshjain43-eng.github.io
+MANAGERDOMAIN= anymanager.io
+anymanager.io, A7475, DIRECT
+google.com, pub-3389025920703065, RESELLER, f08c47fec0942fa0
+google.com, pub-9058291854443881, RESELLER, f08c47fec0942fa0
